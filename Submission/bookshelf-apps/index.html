@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookshelf App | Agmar Putra</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <h1>Bookshelf Apps</h1>
+  </header>
+
+  <main>
+    <section class="container">
+      <div class="action-wrapper">
+        <button class="button-primary" id="button-filter">filter</button>
+        <button class="button-primary" id="button-add">add Book</button>
+      </div>
+
+      <form id="form-filter">
+        <div class="form-filter">
+          <div class="form-group primary-field">
+            <label for="id">Id</label>
+            <input type="text" id="id" name="id">
+          </div>
+
+          <div class="form-group primary-field">
+            <label for="title">Title</label>
+            <input type="text" id="title" name="title">
+          </div>
+
+          <div class="form-group primary-field">
+            <label for="author">Author</label>
+            <input type="text" id="author" name="author">
+          </div>
+
+          <div class="form-group primary-field">
+            <label for="year">Year</label>
+            <input type="number" name="year" id="year" max="2022" step="1">
+          </div>
+        </div>
+
+        <button class="button-primary">find</button>
+      </form>
+
+      <div class="modal" id="modal">
+        <div class="create">
+          <header>
+            <h2>Add to reading list</h2>
+            <span id="close-modal">&times;</span>
+          </header>
+
+          <hr>
+
+          <form id="form-create">
+            <div class="form-group primary-field">
+              <label for="title">Title</label>
+              <input type="text" id="title" name="title" placeholder="Title of the book" required>
+            </div>
+
+            <div class="form-group primary-field">
+              <label for="author">Author</label>
+              <input type="text" id="author" name="author" placeholder="Who wrote the book" required>
+            </div>
+
+            <div class="form-group primary-field">
+              <label for="year">Year</label>
+              <input type="number" name="year" id="year" max="2022" placeholder="year of publication" required>
+            </div>
+
+            <div class="create-action">
+              <button class="button-primary">Add</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="book-list container">
+      <h2>Reading List</h2>
+
+      <article class="book-item" id="reading-list"></article>
+    </section>
+
+    <section class="book-list container">
+      <h2>Finished Reading</h2>
+
+      <article class="book-item" id="finished-reading"></article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Developed by Agmar Putra <br />
+      Contact Me on <a href="mailto:agmarputra@gmail.com">agmarputra@gmail.com</a></p>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script src="js/element.js"></script>
+</body>
+
+</html>

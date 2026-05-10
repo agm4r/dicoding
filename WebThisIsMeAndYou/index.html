@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This is me and you</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <header id="header">
+    <div class="title">
+      <h1>This Is Me & You</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="#my-top-songs">My Top 10</a></li>
+        <li><a href="#your-top-songs">Your Top Songs</a></li>
+        <li><a href="#about-me">About Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div id="content">
+      <article id="my-top-songs">
+        <section>
+          <h2>My Top 10 Songs</h2>
+          
+          <p>I'm personally who can enjoy every genre of music. Pop, folk, country, jazz, and even heavy metal, all of that it can make my day.</p>
+  
+          <p>All my favorite songs are not because of the singer who has a beautiful voice, good melody, viral, or something. I love these songs because they have a connection with every feeling in mine. And these is my favorite songs.</p>
+        </section>
+        
+        <ol>
+          <li>Better by Zayn</li>
+          <li>History by 88rising, Rich Brian</li>
+          <li>Entertainer by Zayn</li>
+          <li>Biar by Bilal Indarajaya</li>
+          <li>Story of my Life by One Direction</li>
+          <li>Exist by Avenged Sevenfold</li>
+          <li>Flowers by Boy Pablo</li>
+          <li>Perlahan by Guyon Waton</li>
+          <li>fOoL fOr YoU by Zayn</li>
+          <li>SLOW DANCING IN THE DARK by Joji</li>
+        </ol>
+      </article>
+
+      <article id="your-top-songs">
+        <section>
+          <h2>Your Top <span id="count"></span> Songs</h2>
+          <p>if you wanna share your favorite, and then please write it down here!</p>
+        </section>
+
+        <form action="" method="GET">
+          <input type="text" name="song">
+          <button type="button" onclick="addSong(this.form)" class="add">Add</button>
+        </form>
+        
+        <ol id="songs-list"></ol>
+      </article>
+    </div>
+
+    <aside>
+      <article id="about-me">
+        <header>
+          <h2>About Me</h2>
+          <figure>
+            <img src="assets/img/agmar.jpg" alt="Agmar Putra Picture">
+          </figure>
+        </header>
+
+        <section>
+          <h3>Hi, I'm Agmar Putra</h3>
+          
+          <p>
+            Junior Front End Developer who has 7 months of experience in UI/UX, responsive design, and application performance. Before that, in high school certified Lembaga Sertifikasi Profesi (LSP) and was trusted by classmates and teachers to become a student leader.
+          </p>
+        </section>
+      </article>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Developed by Agmar Putra <br />
+    Contact Me on <a href="mailto:agmarputra@gmail.com">agmarputra@gmail.com</a></p>
+  </footer>
+
+<script src="assets/js/index.js"></script>
+</body>
+</html>
